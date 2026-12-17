@@ -4,8 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hotel Fazenda Da Lagoa — Queluzito, Minas Gerais</title>
-<meta name="description" content="Hotel Fazenda Da Lagoa, em Queluzito-MG. Chalés com varanda e rede, lagoa com caiaque e pesca, três piscinas e comida mineira no fogão a lenha. O paraíso perto de você.">
-<link rel="icon" href="data:,">
+<meta name="description" content="O paraíso perto de você, em Queluzito-MG: lagoa espelhada com caiaque e pesca, chalés com rede na varanda, três piscinas e comida mineira no fogão a lenha. Reserve pelo WhatsApp.">
+<link rel="canonical" href="https://hoteldalagoa.vercel.app/">
+<meta name="theme-color" content="#233d2c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hotel Fazenda Da Lagoa">
+<meta property="og:title" content="Hotel Fazenda Da Lagoa — O paraíso perto de você">
+<meta property="og:description" content="Uma lagoa espelhada entre morros verdes, chalés com rede na varanda e comida mineira no fogão a lenha, em Queluzito-MG. Venha desacelerar.">
+<meta property="og:url" content="https://hoteldalagoa.vercel.app/">
+<meta property="og:image" content="https://hoteldalagoa.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A lagoa do Hotel Fazenda Da Lagoa espelhando o céu azul e as nuvens, cercada por quaresmeiras floridas">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hotel Fazenda Da Lagoa — O paraíso perto de você">
+<meta name="twitter:description" content="Uma lagoa espelhada entre morros verdes, chalés com rede na varanda e comida mineira no fogão a lenha, em Queluzito-MG. Venha desacelerar.">
+<meta name="twitter:image" content="https://hoteldalagoa.vercel.app/assets/og.jpg">
+<meta name="twitter:image:alt" content="A lagoa do Hotel Fazenda Da Lagoa espelhando o céu azul e as nuvens, cercada por quaresmeiras floridas">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/lagoa-hero-poster.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -563,6 +582,100 @@ header.scrolled .head-cta:hover{background:var(--dourado);border-color:var(--dou
   .exp figcaption{inset:auto 0 0 0;padding:20px 22px}
   .lagoa-grid>div{padding:0}
   .card{padding:0}
+}
+
+/* ajustes finos de finalização: compartilhamento, favicon e mobile */
+html{-webkit-text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent}
+header{width:100%;max-width:100%}
+.brand{justify-content:center;min-height:44px}
+.head-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.btn-link{display:inline-flex;align-items:center;min-height:44px}
+.final-meta a{display:inline-flex;align-items:center;min-height:44px}
+.hero-media video{object-position:50% 50%}
+
+/* botão flutuante sempre alcançável, sem cobrir os CTAs (respiro no hero mobile) */
+.wa-float{left:auto;right:18px;animation:none;opacity:1;visibility:visible;pointer-events:auto;transform:none;transition:transform .35s var(--ease)}
+.wa-float:hover{transform:translateY(-3px) scale(1.04)}
+@media (prefers-reduced-motion:reduce){.wa-float{transition:none}}
+
+@media (max-width:640px){
+  /* header compacto, sem espremer o CTA */
+  header{padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;gap:12px;text-shadow:0 1px 3px rgba(8,30,20,.55),0 2px 16px rgba(8,30,20,.5)}
+  header.scrolled{text-shadow:none}
+  .brand b{font-size:16px}
+  .brand span{font-size:8.5px;letter-spacing:.28em}
+  .head-cta{padding:10px 18px;font-size:13px;flex:none}
+
+  /* hero: título monumental que cabe em 360px, sem encostar no header nem nos CTAs */
+  .hero-inner{padding:118px 20px calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .hero .eyebrow{font-size:10.5px;letter-spacing:.34em;text-shadow:0 1px 3px rgba(8,30,20,.6),0 2px 16px rgba(8,30,20,.55)}
+  .hero h1{margin-top:14px}
+  .hero h1 .l1,.hero h1 .l2{font-size:clamp(46px,13.4vw,60px);line-height:.98}
+  .hero-sub{font-size:16px;line-height:1.6;margin:18px 0 26px;text-shadow:0 1px 3px rgba(8,30,20,.65),0 2px 18px rgba(8,30,20,.6)}
+  .hero-ctas{gap:8px}
+  .hero-ctas .btn{width:100%;justify-content:center;min-height:54px}
+  .hero-ctas .btn-link{margin:0 auto;padding-inline:18px}
+
+  /* capítulos com respiro e títulos que não cortam */
+  .chapter{padding-block:60px}
+  .chapter-head{gap:14px;margin-bottom:30px}
+  .ch-num{font-size:54px}
+  .chapter h2{font-size:clamp(38px,11vw,48px)}
+  .chapter-head .eyebrow{font-size:10.5px;letter-spacing:.32em;margin-top:10px}
+  .lede{font-size:16px;line-height:1.68}
+  .manifesto{padding-block:64px}
+  .manifesto p.big{font-size:clamp(32px,9.4vw,40px)}
+  .ticker span{font-size:20px;padding:0 20px}
+
+  /* texto sobre foto: sombra das letras mais funda, sem voltar o fundo */
+  .lagoa-grid>div,.card,.celebrar .chapter-head,.exp figcaption,.interlude-inner,.final-inner{
+    text-shadow:0 1px 3px rgba(8,30,20,.75),0 2px 14px rgba(8,30,20,.7),0 6px 34px rgba(8,30,20,.55);
+  }
+  .lagoa-grid .chip{padding:11px 16px;font-size:13px;text-shadow:0 1px 3px rgba(8,30,20,.75),0 2px 12px rgba(8,30,20,.65)}
+  .lagoa-grid .caption{left:20px;right:20px}
+  .exp figcaption b{font-size:29px}
+  .card h3{font-size:34px}
+  .card .btn{width:100%;justify-content:center;min-height:54px}
+  .card .phone{font-size:13.5px}
+  .interlude h2{font-size:clamp(42px,12vw,56px)}
+  .interlude-inner{padding-inline:20px;padding-bottom:calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .placa h2{font-size:clamp(38px,11vw,48px)}
+  .placa-frame::before{transform:translate(10px,10px)}
+  .placa figure{margin-right:10px}
+  .final h2{font-size:clamp(44px,13vw,60px)}
+  .final-inner{padding:110px 20px 84px}
+  .final-links .btn{min-height:54px}
+  .final-meta{gap:2px 26px;margin-top:38px}
+  .final-meta span{display:inline-flex;align-items:center;min-height:44px}
+
+  /* fatos sem quebrar e botões confortáveis */
+  .facts{padding-block:48px}
+  .facts-grid{gap:28px 20px}
+  .fact b{font-size:44px}
+  .fact span.lbl{font-size:12px;letter-spacing:.14em}
+  #chales .btn-solid{width:100%;justify-content:center;min-height:54px}
+  .amenities li{padding-block:14px}
+
+  /* WhatsApp flutuante discreto, só no mobile: vidro claro sobre a foto */
+  .wa-float{
+    right:16px;width:56px;height:56px;
+    bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:linear-gradient(160deg,rgba(255,255,255,.62),rgba(255,251,240,.4));
+    border:1px solid rgba(255,255,255,.75);
+    backdrop-filter:blur(16px) saturate(1.6);-webkit-backdrop-filter:blur(16px) saturate(1.6);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 14px 32px rgba(24,48,36,.3);
+  }
+  .wa-float svg{width:28px;height:28px;fill:#128c4a}
+  footer{padding-bottom:calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+@media (max-width:380px){
+  .brand b{font-size:15px}
+  .brand span{letter-spacing:.24em}
+  .head-cta{padding-inline:15px}
+  .hero h1 .l1,.hero h1 .l2{font-size:clamp(43px,13.4vw,50px)}
+  .chapter h2{font-size:37px}
+  .fact b{font-size:40px}
 }
 </style>
 </head>
